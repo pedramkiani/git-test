@@ -1,5 +1,3 @@
-document.querySelectorAll('button').forEach(btn => {
-    btn.addEventListener('click', () => {
-      console.log('delete');
-    });
-  });
+const age = 25;
+
+console.log(age ?? 18);
